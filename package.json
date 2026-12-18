@@ -18,7 +18,7 @@
     }
   ],
   "dependencies": {
-    "@woovi/graphql-mongoose-loader": "6.0.0",
+    "@woovi/graphql-mongoose-loader": "7.0.0",
     "graphql-relay": "^0.10.2"
   },
   "peerDependencies": {
