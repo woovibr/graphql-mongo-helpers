@@ -1,7 +1,7 @@
 {
   "name": "@woovi/graphql-mongo-helpers",
   "description": "Mongo helpers to be used when building a GraphQL API",
-  "version": "5.0.5",
+  "version": "5.0.6",
   "author": {
     "name": "Entria",
     "email": "dev@woovi.com",
@@ -18,7 +18,7 @@
     }
   ],
   "dependencies": {
-    "@woovi/graphql-mongoose-loader": "6.0.0",
+    "@woovi/graphql-mongoose-loader": "7.0.0",
     "graphql-relay": "^0.10.2"
   },
   "peerDependencies": {
